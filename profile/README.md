@@ -6,6 +6,16 @@ A collection of production-ready MCP servers and utilities for AI agents, diagno
 
 ## 🚀 Featured Projects
 
+### [mcp-agent-manager](https://github.com/jagilber-org/mcp-agent-manager)
+MCP server for multi-agent orchestration. Provides agent lifecycle management, skill-based routing, automation rules, workspace monitoring, cross-repo dispatch, and a real-time SSE dashboard.
+
+**Key Features:**
+- Agent registry with skill-based task routing
+- Automation rule engine with execution pipeline
+- Inter-agent messaging with peer mesh and TTL sweep
+- Real-time HTTP/HTTPS dashboard with SSE updates
+- Cross-repo dispatch and workspace monitoring
+
 ### [mcp-index-server](https://github.com/jagilber-org/mcp-index-server)
 Enterprise-grade instruction catalog and governance system for AI agents. Enables dynamic tool discovery, lifecycle management, and multi-agent coordination.
 
@@ -33,27 +43,9 @@ PowerShell command execution server with command learning, safety validation, an
 - Azure/Windows management integration
 - Streaming output support
 
-### [kusto-dashboard-manager](https://github.com/jagilber-org/kusto-dashboard-manager)
-Azure Data Explorer dashboard automation and KQL query management. Streamlines Kusto operations for Service Fabric, Azure Batch, and custom telemetry.
-
-**Key Features:**
-- Dynamic dashboard generation from KQL
-- Pre-built Service Fabric diagnostic queries
-- Time range and filter parameterization
-- Export to JSON/ARM templates
-
-### [chrome-screenshot-sanitizer](https://github.com/jagilber-org/chrome-screenshot-sanitizer)
-Browser automation for Azure Portal screenshot capture with PII sanitization. Perfect for documentation, troubleshooting guides, and compliance requirements.
-
-**Key Features:**
-- Chrome DevTools Protocol integration
-- Real-time DOM element replacement
-- Cookie-based Azure authentication
-- Environment-based configuration
-
 ---
 
-## 📊 Technology Stack
+## 🛠 Technology Stack
 
 **Languages:** TypeScript, PowerShell, Python  
 **Protocols:** Model Context Protocol (MCP), Chrome DevTools Protocol  
@@ -64,6 +56,6 @@ Browser automation for Azure Portal screenshot capture with PII sanitization. Pe
 
 All projects follow standard contribution guidelines with pre-commit hooks for security scanning, linting, and testing. See individual repository CONTRIBUTING.md files for details.
 
-## 📜 License
+## 📄 License
 
 All projects are MIT licensed. See LICENSE files in individual repositories.
