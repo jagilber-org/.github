@@ -1,0 +1,7 @@
+{
+  "tagline": "Open-source MCP tooling and Azure automation scripts.",
+  "poc": "jagilber",
+  "exclude": [
+    ".github"
+  ]
+}
